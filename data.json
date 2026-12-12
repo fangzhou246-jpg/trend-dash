@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-11 18:45（北京时间）",
+ "updated_at": "2026-12-12 11:54（北京时间）",
  "github": [
   {
    "name": "magnitudedev/magnitude",
    "url": "https://github.com/magnitudedev/magnitude",
    "desc": "一款开源推理引擎，可将模型分布在您的 GPU、RAM 和 SSD 上，从而使其能在普通的 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 以及仅使用 CPU 的设备。",
    "lang": "Rust",
-   "stars": "17082",
-   "gain": "+6,347",
+   "stars": "17696",
+   "gain": "+7,587",
    "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
   },
   {
@@ -15,8 +15,8 @@
    "url": "https://github.com/jesdga95/basalt",
    "desc": "针对 NVIDIA Blackwell 优化的本地推理引擎",
    "lang": "C++",
-   "stars": "5883",
-   "gain": "+2,859",
+   "stars": "6166",
+   "gain": "+3,232",
    "desc_en": "Local inference engine optimized for NVIDIA Blackwell"
   },
   {
@@ -24,8 +24,8 @@
    "url": "https://github.com/thesysdev/openui",
    "desc": "生成式用户界面的开放标准",
    "lang": "TypeScript",
-   "stars": "22612",
-   "gain": "+5,893",
+   "stars": "22826",
+   "gain": "+5,928",
    "desc_en": "The Open Standard for Generative UI"
   },
   {
@@ -33,8 +33,8 @@
    "url": "https://github.com/Niko1221/Strata",
    "desc": "在任何消费级硬件上运行大型AI模型：Windows/Linux/Mac一键安装。Strata推理引擎支持所有英特尔、AMD、英伟达和苹果硬件。",
    "lang": "C++",
-   "stars": "60226",
-   "gain": "+9,398",
+   "stars": "60793",
+   "gain": "+9,831",
    "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
   },
   {
@@ -42,16 +42,16 @@
    "url": "https://github.com/andrewyng/openworker",
    "desc": "",
    "lang": "Python",
-   "stars": "23038",
-   "gain": "+2,909"
+   "stars": "23219",
+   "gain": "+2,919"
   },
   {
    "name": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "desc": "根据热门品牌设计系统整理的 DESIGN.md 文件集。将其中一个文件放入你的项目中，让编码代理生成匹配的 UI。",
    "lang": "",
-   "stars": "138943",
-   "gain": "+6,790",
+   "stars": "139254",
+   "gain": "+6,685",
    "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
   },
   {
@@ -59,8 +59,8 @@
    "url": "https://github.com/BitterSecurity/Decepticon",
    "desc": "红队专用自主黑客代理",
    "lang": "Python",
-   "stars": "10833",
-   "gain": "+3,337",
+   "stars": "11074",
+   "gain": "+3,748",
    "desc_en": "Autonomous Hacking Agent for Red Team"
   },
   {
@@ -68,8 +68,8 @@
    "url": "https://github.com/jundot/omlx",
    "desc": "支持 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——可通过 macOS 菜单栏进行管理",
    "lang": "Python",
-   "stars": "25430",
-   "gain": "+1,179",
+   "stars": "25496",
+   "gain": "+1,236",
    "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
   },
   {
@@ -77,8 +77,8 @@
    "url": "https://github.com/Infisical/infisical",
    "desc": "Infisical 是一个用于保护机密信息、证书、访问权限和 AI 代理的开源平台。",
    "lang": "TypeScript",
-   "stars": "33709",
-   "gain": "+2,610",
+   "stars": "33787",
+   "gain": "+2,684",
    "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
   },
   {
@@ -86,16 +86,16 @@
    "url": "https://github.com/langbot-app/LangBot",
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "lang": "Python",
-   "stars": "22565",
-   "gain": "+1,916"
+   "stars": "23168",
+   "gain": "+3,346"
   },
   {
    "name": "ArnasDon/wacrm",
    "url": "https://github.com/ArnasDon/wacrm",
    "desc": "适用于 WhatsApp 的自托管 CRM 模板——支持共享收件箱、联系人、销售漏斗、群发消息以及无代码自动化。分叉、定制品牌、自行托管。",
    "lang": "TypeScript",
-   "stars": "4354",
-   "gain": "+1,372",
+   "stars": "4411",
+   "gain": "+1,497",
    "desc_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
   },
   {
@@ -103,8 +103,8 @@
    "url": "https://github.com/stablyai/orca",
    "desc": "Orca 允许您通过自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。支持桌面端、移动端和远程运行环境。",
    "lang": "TypeScript",
-   "stars": "174568",
-   "gain": "+18,651",
+   "stars": "176061",
+   "gain": "+19,578",
    "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
   },
   {
@@ -112,8 +112,8 @@
    "url": "https://github.com/bitcoin/bitcoin",
    "desc": "比特币核心（Bitcoin Core）集成/预发布分支",
    "lang": "C++",
-   "stars": "92344",
-   "gain": "+1,566",
+   "stars": "92365",
+   "gain": "+1,547",
    "desc_en": "Bitcoin Core integration/staging tree"
   },
   {
@@ -121,8 +121,8 @@
    "url": "https://github.com/jackwener/OpenCLI",
    "desc": "将任何网站变身为您的命令行界面（CLI），并为 AI 代理（Claude Code、Cursor、MCP）自动登录 Chrome 浏览器。内置 170 多个网站适配器 + 通用浏览器基础功能。",
    "lang": "JavaScript",
-   "stars": "33110",
-   "gain": "+1,540",
+   "stars": "33183",
+   "gain": "+1,558",
    "desc_en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
   },
   {
@@ -130,8 +130,8 @@
    "url": "https://github.com/unslothai/unsloth",
    "desc": "用于运行和训练大型语言模型（LLM）及扩散模型的本地化用户界面。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型。",
    "lang": "Python",
-   "stars": "83245",
-   "gain": "+2,496",
+   "stars": "83464",
+   "gain": "+2,539",
    "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
   },
   {
@@ -139,8 +139,8 @@
    "url": "https://github.com/ethanplusai/sellbird",
    "desc": "Sellbird（原名Harvey）：一款基于您的Claude或ChatGPT套餐运行的开源外联平台。该平台可查找企业及决策者、验证邮箱地址、撰写个性化的冷邮件、发送邮件并处理回复。",
    "lang": "Python",
-   "stars": "10443",
-   "gain": "+2,255",
+   "stars": "10640",
+   "gain": "+2,247",
    "desc_en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
   },
   {
@@ -148,8 +148,8 @@
    "url": "https://github.com/dmtrKovalenko/fframes",
    "desc": "一个真正快速的程序化视频渲染框架",
    "lang": "Rust",
-   "stars": "6662",
-   "gain": "+1,789",
+   "stars": "6809",
+   "gain": "+1,748",
    "desc_en": "programmatic video rendering framework that is actually fast"
   },
   {
@@ -157,611 +157,610 @@
    "url": "https://github.com/figma/mcp-server-guide",
    "desc": "Figma MCP 服务器使用指南",
    "lang": "Python",
-   "stars": "2587",
-   "gain": "+304",
+   "stars": "2607",
+   "gain": "+336",
    "desc_en": "A guide on how to use the Figma MCP server"
   }
  ],
  "world": [
   {
-   "title": "《美国派》和《文森特》的创作型歌手唐·麦克莱恩去世，享年81岁",
-   "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-   "site": "donmclean.com",
-   "points": 37,
-   "source": "Hacker News",
-   "title_en": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81"
-  },
-  {
-   "title": "你儿子是开源人工智能黑客吗？",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "site": "trustmebrocertificateauthority.com",
-   "points": 479,
-   "source": "Hacker News",
-   "title_en": "Is your son an open source AI hacker?"
-  },
-  {
-   "title": "DeepSeek正考虑进行2500亿美元的首次公开募股，计划于2月前提交申请",
-   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "site": "reuters.com",
-   "points": 93,
-   "source": "Hacker News",
-   "title_en": "DeepSeek weighs $250B IPO, filing by February"
-  },
-  {
-   "title": "GitLab 向每个实例推送了一个提示符注入",
-   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "site": "blog.dera.page",
-   "points": 642,
-   "source": "Hacker News",
-   "title_en": "GitLab pushes a prompt injection to every instance"
-  },
-  {
-   "title": "《新世纪福音战士》用户界面",
-   "url": "https://www.ff.bio/ui/evangelion",
-   "site": "ff.bio",
-   "points": 758,
-   "source": "Hacker News",
-   "title_en": "Evangelion UI"
-  },
-  {
-   "title": "如何利用人工智能制作真正的像素艺术游戏",
-   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "site": "mopan.ai",
-   "points": 140,
-   "source": "Hacker News",
-   "title_en": "How to Make Real Pixel Art Games with AI"
-  },
-  {
-   "title": "克劳德试图用一种虚构的语言来隐藏它的思维。一位语言学家对其进行了破译",
-   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "site": "twitter.com",
-   "points": 222,
-   "source": "Hacker News",
-   "title_en": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
-  },
-  {
-   "title": "请让上网本回归吧",
-   "url": "https://jetgirl.art/bring-back-netbooks-please/",
-   "site": "jetgirl.art",
-   "points": 423,
-   "source": "Hacker News",
-   "title_en": "Bring back netbooks please"
-  },
-  {
-   "title": "预训练数据在错配中可能起着重要作用",
-   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-   "site": "alignment.anthropic.com",
-   "points": 182,
-   "source": "Hacker News",
-   "title_en": "Pretraining data can play a large role in misalignment"
-  },
-  {
-   "title": "关注，真的就是你所需要的全部",
-   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-   "site": "nickalexander.org",
-   "points": 619,
-   "source": "Hacker News",
-   "title_en": "Attention really is all you need"
-  },
-  {
-   "title": "两个美术设计的对比：《罗摩衍那》与《鲸落》",
-   "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
-   "site": "arstechnica.com",
-   "points": 20,
-   "source": "Hacker News",
-   "title_en": "A tale of two production designs: Ramayana and Whalefall"
-  },
-  {
-   "title": "丹麦新社交网络Theta在两天内用户数达到8.6万",
-   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-   "site": "cphpost.dk",
-   "points": 940,
-   "source": "Hacker News",
-   "title_en": "New Danish social network Theta reaches 86k users in two days"
-  },
-  {
-   "title": "Gemini Transcribe 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "site": "blog.google",
-   "points": 522,
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "site": "openai.com",
+   "points": 1208,
    "source": "Hacker News"
   },
   {
-   "title": "没有源代码？没问题。通过逆向工程添加功能",
-   "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
-   "site": "medium.com",
-   "points": 35,
-   "source": "Hacker News",
-   "title_en": "No Source Code? No Problem. Adding Features Through Reverse Engineering"
-  },
-  {
-   "title": "破解 HDCP 2.x——第一部分：固件中的密钥",
-   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-   "site": "binary.ninja",
-   "points": 177,
-   "source": "Hacker News",
-   "title_en": "Breaking HDCP 2.x – Part 1: Keys in the Firmware"
-  },
-  {
-   "title": "美国政府和前沿人工智能实验室是否正密谋淘汰开放权重的人工智能模型？",
-   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "site": "twitter.com",
-   "points": 614,
-   "source": "Hacker News",
-   "title_en": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
-  },
-  {
-   "title": "将代码可视化非常有帮助",
-   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-   "site": "robimoller.com",
-   "points": 266,
-   "source": "Hacker News",
-   "title_en": "Visualizing code helps a lot"
-  },
-  {
-   "title": "Tensordyne 正利用对数算法提高人工智能的效率",
-   "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-   "site": "zach.be",
-   "points": 8,
-   "source": "Hacker News",
-   "title_en": "Tensordyne is making AI more efficient using logarithms"
-  },
-  {
-   "title": "我又开始把黑莓当日常代步工具用了（算是吧）",
-   "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-   "site": "scd31.com",
-   "points": 3,
-   "source": "Hacker News",
-   "title_en": "I'm Back to Daily-Driving a BlackBerry Kind Of"
-  },
-  {
-   "title": "Artex：基于人工智能的自主渗透测试系统",
-   "url": "https://github.com/BaaRai/ARTEX",
+   "title": "《Cosmopolitan》第5.0版",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
    "site": "github.com",
-   "points": 141,
+   "points": 161,
    "source": "Hacker News",
-   "title_en": "Artex: AI autonomous penetration testing system"
+   "title_en": "Cosmopolitan v5.0"
   },
   {
-   "title": "Grafana 推出了适用于可观测性的开放权重模型",
-   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-   "site": "grafana.com",
-   "points": 298,
+   "title": "便携版 Markdown——PDF 的替代方案",
+   "url": "https://portablemarkdown.com",
+   "site": "portablemarkdown.com",
+   "points": 258,
    "source": "Hacker News",
-   "title_en": "Grafana introduces open-weight models for Observability"
+   "title_en": "Portable Markdown – A PDF Alternative"
   },
   {
-   "title": "Romacs：用Rust编写的Emacs，速度提升180倍，终于支持多线程了",
-   "url": "https://thanosapollo.org/posts/romacs-intro/",
-   "site": "thanosapollo.org",
-   "points": 236,
+   "title": "Show HN：我给孩子们组装了一台复古游戏机",
+   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+   "site": "simedw.com",
+   "points": 140,
    "source": "Hacker News",
-   "title_en": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded"
+   "title_en": "Show HN: I built a retro game console for my kids"
   },
   {
-   "title": "CircuitPlan——导入纸质原理图，输出分步面包板指南",
-   "url": "https://circuitplan.com/",
-   "site": "circuitplan.com",
-   "points": 38,
+   "title": "在科学论文中检测未报告的随机数生成",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "site": "moreisdifferent.blog",
+   "points": 167,
    "source": "Hacker News",
-   "title_en": "CircuitPlan – paper schematics in, step-by-step breadboard guide out"
+   "title_en": "Detecting unreported random number generation in scientific papers"
   },
   {
-   "title": "Show HN：利用 Underlay，在 Mac 上无需双系统启动即可实现 Arch Linux 全屏运行",
-   "url": "https://seg6.space/underlay/",
-   "site": "seg6.space",
-   "points": 63,
+   "title": "外交官眼中的世界",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "site": "asteriskmag.com",
+   "points": 39,
    "source": "Hacker News",
-   "title_en": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+   "title_en": "How Diplomats See the World"
   },
   {
-   "title": "ZAYA1.5-8B-Diffusion：在 SWE-bench Verified 测试中达到 61.1%，解码速度提升 2.1 倍",
-   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-   "site": "zyphra.com",
-   "points": 141,
+   "title": "Jank 将更名为 ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "site": "jank-lang.org",
+   "points": 318,
    "source": "Hacker News",
-   "title_en": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding"
+   "title_en": "Jank is being renamed to ClojureNative"
   },
   {
-   "title": "全球护照、签证和移民系统的安全漏洞",
-   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-   "site": "eaton-works.com",
-   "points": 12,
+   "title": "我将家庭网络升级到了10 Gb/s，而我的宽带速度是8 Gb/s",
+   "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+   "site": "louwrentius.com",
+   "points": 37,
    "source": "Hacker News",
-   "title_en": "Compromising Global Passport, Visa and Immigration Systems"
+   "title_en": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet"
   },
   {
-   "title": "AlphaFold Kinome：绘制细胞内部连接图谱",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "site": "deepmind.google",
-   "points": 302,
+   "title": "一件更多人应该做的善举",
+   "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+   "site": "unturnedhovel.bearblog.dev",
+   "points": 116,
    "source": "Hacker News",
-   "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+   "title_en": "A kind thing more people should do"
   },
   {
-   "title": "Boom Supersonic 如何从零开始研制喷气发动机 [视频]",
-   "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-   "site": "youtube.com",
-   "points": 112,
+   "title": "Show HN：AI时代：自1700年以来的人工智能开放时间线",
+   "url": "https://eraofai.org/",
+   "site": "eraofai.org",
+   "points": 17,
    "source": "Hacker News",
-   "title_en": "How Boom Supersonic is building a jet engine from scratch [video]"
+   "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
   },
   {
-   "title": "艺术还是亲眼欣赏最棒",
-   "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-   "site": "tourreilles.com",
-   "points": 132,
+   "title": "GPT-6.3 Astra 的得分比 Claude Fable 5.2 低 1 分，而每项任务的成本约为后者的四分之一",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "site": "artificialanalysis.ai",
+   "points": 291,
    "source": "Hacker News",
-   "title_en": "Art is best seen in person"
+   "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
   },
   {
-   "title": "漏洞泛滥源于40年的技术债务 [pdf]",
-   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-   "site": "spaf.cerias.purdue.edu",
-   "points": 347,
+   "title": "法国首个电子乐器图书馆将在圣但尼市开业",
+   "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+   "site": "djmag.com",
+   "points": 37,
    "source": "Hacker News",
-   "title_en": "The vulnerability flood is 40 years of technical debt [pdf]"
+   "title_en": "France's first electronic instrument library to open in Saint-Denis"
+  },
+  {
+   "title": "加密学研究人员的声明",
+   "url": "https://cryptography-letter.ai",
+   "site": "cryptography-letter.ai",
+   "points": 377,
+   "source": "Hacker News",
+   "title_en": "A Statement from Cryptography Researchers"
+  },
+  {
+   "title": "大规模进化策略：超越强化学习的LLM微调",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "site": "arxiv.org",
+   "points": 184,
+   "source": "Hacker News",
+   "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+  },
+  {
+   "title": "Crush v1.0",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "site": "github.com",
+   "points": 191,
+   "source": "Hacker News"
+  },
+  {
+   "title": "雷蒙德·鲁塞尔1914年的小说预见了数字复活的时代",
+   "url": "https://blue-continuum.com/the-invention-of-immortality",
+   "site": "blue-continuum.com",
+   "points": 9,
+   "source": "Hacker News",
+   "title_en": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
+  },
+  {
+   "title": "据报道，曾披露14个Windows零日漏洞的研究员MSNightmare已去世",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "site": "blog.projectnightcrawler.dev",
+   "points": 514,
+   "source": "Hacker News",
+   "title_en": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
+  },
+  {
+   "title": "半径",
+   "url": "https://earendil.com/posts/radius/",
+   "site": "earendil.com",
+   "points": 258,
+   "source": "Hacker News",
+   "title_en": "Radius"
+  },
+  {
+   "title": "我的自行车被偷了。我追踪到了它，并把它找了回来。",
+   "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+   "site": "duggan.ie",
+   "points": 123,
+   "source": "Hacker News",
+   "title_en": "My bike was stolen. I tracked it down and got it back"
+  },
+  {
+   "title": "精益很酷，但你听说过达芙妮吗？",
+   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+   "site": "gavinray97.github.io",
+   "points": 183,
+   "source": "Hacker News",
+   "title_en": "Lean is cool, but have you heard of Dafny?"
+  },
+  {
+   "title": "向HN提问：有哪些适合学习人工智能的技术书籍？",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "site": "news.ycombinator.com",
+   "points": 145,
+   "source": "Hacker News",
+   "title_en": "Ask HN: Technical books for learning AI?"
+  },
+  {
+   "title": "PostHog 遭遇了攻击，我们正在采取哪些应对措施",
+   "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+   "site": "posthog.com",
+   "points": 106,
+   "source": "Hacker News",
+   "title_en": "PostHog got attacked and what we're doing about it"
+  },
+  {
+   "title": "TensorFlow 进入维护模式",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "site": "developers.googleblog.com",
+   "points": 24,
+   "source": "Hacker News",
+   "title_en": "TensorFlow Enters Maintenance Mode"
+  },
+  {
+   "title": "RISC-V 指令集架构（ISA）手册获批为 ISO/IEC 26791 国际标准",
+   "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+   "site": "riscv.org",
+   "points": 87,
+   "source": "Hacker News",
+   "title_en": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards"
+  },
+  {
+   "title": "达里奥·阿莫德伊想通过《TRACE法案》摧毁开放式大型语言模型吗？",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "site": "impidev.substack.com",
+   "points": 1862,
+   "source": "Hacker News",
+   "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+  },
+  {
+   "title": "降落在带电输电线上的无人机，并利用磁场进行充电",
+   "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+   "site": "blog.adafruit.com",
+   "points": 125,
+   "source": "Hacker News",
+   "title_en": "Drones that land on live power lines and recharge from the magnetic field"
+  },
+  {
+   "title": "IBM 禁止就 HashiCorp 事件进行沟通",
+   "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "site": "twitter.com",
+   "points": 357,
+   "source": "Hacker News",
+   "title_en": "IBM banning communications about HashiCorp incident"
+  },
+  {
+   "title": "Show HN：球面图集（同伦群，精简版）",
+   "url": "https://spheres.konradvoelkel.com/",
+   "site": "spheres.konradvoelkel.com",
+   "points": 4,
+   "source": "Hacker News",
+   "title_en": "Show HN: Atlas of Spheres (homotopy groups, lean)"
+  },
+  {
+   "title": "克劳德怀疑我在去除自己拥有的Kindle电子书中的DRM保护，于是自动关闭了系统",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "site": "twitter.com",
+   "points": 378,
+   "source": "Hacker News",
+   "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+  },
+  {
+   "title": "《秘密方阵：为什么二次型主宰着物理学？》",
+   "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+   "site": "galileo-unbound.blog",
+   "points": 87,
+   "source": "Hacker News",
+   "title_en": "Secret Squares: Why Do Quadratic Forms Rule Physics?"
   }
  ],
  "china": [
   {
-   "title": "两名女兵雨中下直升机步调瞬间一致",
-   "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E5%A5%B3%E5%85%B5%E9%9B%A8%E4%B8%AD%E4%B8%8B%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%AD%A5%E8%B0%83%E7%9E%AC%E9%97%B4%E4%B8%80%E8%87%B4",
-   "hot": "7809356",
+   "title": "6名原中管干部被通报 中纪委发声",
+   "url": "https://www.baidu.com/s?wd=6%E5%90%8D%E5%8E%9F%E4%B8%AD%E7%AE%A1%E5%B9%B2%E9%83%A8%E8%A2%AB%E9%80%9A%E6%8A%A5%20%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0",
+   "hot": "7809225",
    "source": "百度热搜"
   },
   {
-   "title": "中方回应普京最新涉华表态",
-   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81",
-   "hot": "7714675",
+   "title": "1.5亿养老金账户 为什么大多躺平了",
+   "url": "https://www.baidu.com/s?wd=1.5%E4%BA%BF%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7%20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E8%BA%BA%E5%B9%B3%E4%BA%86",
+   "hot": "7713530",
    "source": "百度热搜"
   },
   {
-   "title": "中国汽车如何“扎根”全球市场",
-   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E2%80%9C%E6%89%8E%E6%A0%B9%E2%80%9D%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA",
-   "hot": "7617342",
+   "title": "中央定调扩大内需和就业优先 怎么干",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E6%89%A9%E5%A4%A7%E5%86%85%E9%9C%80%E5%92%8C%E5%B0%B1%E4%B8%9A%E4%BC%98%E5%85%88%20%E6%80%8E%E4%B9%88%E5%B9%B2",
+   "hot": "7618208",
    "source": "百度热搜"
   },
   {
-   "title": "12306突现0.5元高铁票 官方回应",
-   "url": "https://www.baidu.com/s?wd=12306%E7%AA%81%E7%8E%B00.5%E5%85%83%E9%AB%98%E9%93%81%E7%A5%A8%20%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94",
-   "hot": "7522569",
+   "title": "2027年居民医保个人缴费标准为400元",
+   "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%B1%85%E6%B0%91%E5%8C%BB%E4%BF%9D%E4%B8%AA%E4%BA%BA%E7%BC%B4%E8%B4%B9%E6%A0%87%E5%87%86%E4%B8%BA400%E5%85%83",
+   "hot": "7521483",
    "source": "百度热搜"
   },
   {
-   "title": "爱吃苹果糖的人天塌了",
-   "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86",
-   "hot": "7426343",
+   "title": "100元买2斤废弃鹅毛自制鹅绒服",
+   "url": "https://www.baidu.com/s?wd=100%E5%85%83%E4%B9%B02%E6%96%A4%E5%BA%9F%E5%BC%83%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E9%B9%85%E7%BB%92%E6%9C%8D",
+   "hot": "7426067",
    "source": "百度热搜"
   },
   {
-   "title": "被报道后镇政府4小时还清44万欠款",
-   "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E6%8A%A5%E9%81%93%E5%90%8E%E9%95%87%E6%94%BF%E5%BA%9C4%E5%B0%8F%E6%97%B6%E8%BF%98%E6%B8%8544%E4%B8%87%E6%AC%A0%E6%AC%BE",
-   "hot": "7332588",
+   "title": "电影版《偷偷藏不住》今日上映",
+   "url": "https://www.baidu.com/s?wd=%E7%94%B5%E5%BD%B1%E7%89%88%E3%80%8A%E5%81%B7%E5%81%B7%E8%97%8F%E4%B8%8D%E4%BD%8F%E3%80%8B%E4%BB%8A%E6%97%A5%E4%B8%8A%E6%98%A0",
+   "hot": "7330076",
    "source": "百度热搜"
   },
   {
-   "title": "梁杰财案嫌犯母亲再爆粗",
-   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E5%86%8D%E7%88%86%E7%B2%97",
-   "hot": "7235957",
+   "title": "霍启山娜然今日大婚",
+   "url": "https://www.baidu.com/s?wd=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%BB%8A%E6%97%A5%E5%A4%A7%E5%A9%9A",
+   "hot": "7233322",
    "source": "百度热搜"
   },
   {
-   "title": "拟禁止在飞机上使用充电宝",
-   "url": "https://www.baidu.com/s?wd=%E6%8B%9F%E7%A6%81%E6%AD%A2%E5%9C%A8%E9%A3%9E%E6%9C%BA%E4%B8%8A%E4%BD%BF%E7%94%A8%E5%85%85%E7%94%B5%E5%AE%9D",
-   "hot": "7141990",
+   "title": "不仅有机器狼 还有机器蛛",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E4%BB%85%E6%9C%89%E6%9C%BA%E5%99%A8%E7%8B%BC%20%E8%BF%98%E6%9C%89%E6%9C%BA%E5%99%A8%E8%9B%9B",
+   "hot": "7136185",
    "source": "百度热搜"
   },
   {
-   "title": "今年最松弛的明星综艺来了",
-   "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E6%9D%BE%E5%BC%9B%E7%9A%84%E6%98%8E%E6%98%9F%E7%BB%BC%E8%89%BA%E6%9D%A5%E4%BA%86",
-   "hot": "7048879",
+   "title": "杀害梁杰财前 3名嫌犯反复辱骂乘客",
+   "url": "https://www.baidu.com/s?wd=%E6%9D%80%E5%AE%B3%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%89%8D%203%E5%90%8D%E5%AB%8C%E7%8A%AF%E5%8F%8D%E5%A4%8D%E8%BE%B1%E9%AA%82%E4%B9%98%E5%AE%A2",
+   "hot": "7045432",
    "source": "百度热搜"
   },
   {
-   "title": "袁泉吴越罕见同框梦回《我的前半生》",
-   "url": "https://www.baidu.com/s?wd=%E8%A2%81%E6%B3%89%E5%90%B4%E8%B6%8A%E7%BD%95%E8%A7%81%E5%90%8C%E6%A1%86%E6%A2%A6%E5%9B%9E%E3%80%8A%E6%88%91%E7%9A%84%E5%89%8D%E5%8D%8A%E7%94%9F%E3%80%8B",
-   "hot": "6950869",
+   "title": "凯尔特人击败马刺首夺NBA杯冠军",
+   "url": "https://www.baidu.com/s?wd=%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%E5%87%BB%E8%B4%A5%E9%A9%AC%E5%88%BA%E9%A6%96%E5%A4%BANBA%E6%9D%AF%E5%86%A0%E5%86%9B",
+   "hot": "6953141",
    "source": "百度热搜"
   },
   {
-   "title": "“新疆乌鲁木齐停车费无上限”不实",
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%81%9C%E8%BD%A6%E8%B4%B9%E6%97%A0%E4%B8%8A%E9%99%90%E2%80%9D%E4%B8%8D%E5%AE%9E",
-   "hot": "6854651",
+   "title": "“无人机打药坑害百姓”是谣言",
+   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E8%8D%AF%E5%9D%91%E5%AE%B3%E7%99%BE%E5%A7%93%E2%80%9D%E6%98%AF%E8%B0%A3%E8%A8%80",
+   "hot": "6857108",
    "source": "百度热搜"
   },
   {
-   "title": "王晓东被“双开”",
-   "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D",
-   "hot": "6754009",
+   "title": "建议别把装菜的塑料袋放进冰箱",
+   "url": "https://www.baidu.com/s?wd=%E5%BB%BA%E8%AE%AE%E5%88%AB%E6%8A%8A%E8%A3%85%E8%8F%9C%E7%9A%84%E5%A1%91%E6%96%99%E8%A2%8B%E6%94%BE%E8%BF%9B%E5%86%B0%E7%AE%B1",
+   "hot": "6751115",
    "source": "百度热搜"
   },
   {
-   "title": "梁杰财表弟回应千万美元捐款用途",
-   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%A1%A8%E5%BC%9F%E5%9B%9E%E5%BA%94%E5%8D%83%E4%B8%87%E7%BE%8E%E5%85%83%E6%8D%90%E6%AC%BE%E7%94%A8%E9%80%94",
-   "hot": "6659033",
+   "title": "又有3名未成年在纽约地铁群殴男子",
+   "url": "https://www.baidu.com/s?wd=%E5%8F%88%E6%9C%893%E5%90%8D%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9C%A8%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E7%BE%A4%E6%AE%B4%E7%94%B7%E5%AD%90",
+   "hot": "6656469",
    "source": "百度热搜"
   },
   {
-   "title": "王菲谢霆锋一起从香港返京",
-   "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E8%8F%B2%E8%B0%A2%E9%9C%86%E9%94%8B%E4%B8%80%E8%B5%B7%E4%BB%8E%E9%A6%99%E6%B8%AF%E8%BF%94%E4%BA%AC",
-   "hot": "6570297",
+   "title": "机票预订量暴涨超500%！价格低至1折",
+   "url": "https://www.baidu.com/s?wd=%E6%9C%BA%E7%A5%A8%E9%A2%84%E8%AE%A2%E9%87%8F%E6%9A%B4%E6%B6%A8%E8%B6%85500%25%EF%BC%81%E4%BB%B7%E6%A0%BC%E4%BD%8E%E8%87%B31%E6%8A%98",
+   "hot": "6572856",
    "source": "百度热搜"
   },
   {
-   "title": "追踪濒死病猪宰销产业链",
-   "url": "https://www.baidu.com/s?wd=%E8%BF%BD%E8%B8%AA%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E5%AE%B0%E9%94%80%E4%BA%A7%E4%B8%9A%E9%93%BE",
-   "hot": "6472606",
+   "title": "身上瘙痒老不好 别再只当成皮肤病",
+   "url": "https://www.baidu.com/s?wd=%E8%BA%AB%E4%B8%8A%E7%98%99%E7%97%92%E8%80%81%E4%B8%8D%E5%A5%BD%20%E5%88%AB%E5%86%8D%E5%8F%AA%E5%BD%93%E6%88%90%E7%9A%AE%E8%82%A4%E7%97%85",
+   "hot": "6463140",
    "source": "百度热搜"
   },
   {
-   "title": "哔哩哔哩被约谈",
-   "url": "https://www.baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88",
-   "hot": "6369724",
+   "title": "陈丽君李云霄破格晋升正高级职称",
+   "url": "https://www.baidu.com/s?wd=%E9%99%88%E4%B8%BD%E5%90%9B%E6%9D%8E%E4%BA%91%E9%9C%84%E7%A0%B4%E6%A0%BC%E6%99%8B%E5%8D%87%E6%AD%A3%E9%AB%98%E7%BA%A7%E8%81%8C%E7%A7%B0",
+   "hot": "6371502",
    "source": "百度热搜"
   },
   {
-   "title": "内塔尼亚胡为什么下台了",
-   "url": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8B%E5%8F%B0%E4%BA%86",
-   "hot": "6276639",
+   "title": "头发有救了？科学家造出“生发电梳”",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%B4%E5%8F%91%E6%9C%89%E6%95%91%E4%BA%86%EF%BC%9F%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%87%BA%E2%80%9C%E7%94%9F%E5%8F%91%E7%94%B5%E6%A2%B3%E2%80%9D",
+   "hot": "6285007",
    "source": "百度热搜"
   },
   {
-   "title": "“雨再大我都要来”",
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9B%A8%E5%86%8D%E5%A4%A7%E6%88%91%E9%83%BD%E8%A6%81%E6%9D%A5%E2%80%9D",
-   "hot": "6189513",
+   "title": "当地回应农村白事办席需提前5天报备",
+   "url": "https://www.baidu.com/s?wd=%E5%BD%93%E5%9C%B0%E5%9B%9E%E5%BA%94%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E9%9C%80%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87",
+   "hot": "6190165",
    "source": "百度热搜"
   },
   {
-   "title": "朱昌杰严重违纪违法被开除党籍",
-   "url": "https://www.baidu.com/s?wd=%E6%9C%B1%E6%98%8C%E6%9D%B0%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D",
-   "hot": "6084915",
+   "title": "法官夸梁杰财案13岁嫌犯是模范居民",
+   "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%AE%98%E5%A4%B8%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8813%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%98%AF%E6%A8%A1%E8%8C%83%E5%B1%85%E6%B0%91",
+   "hot": "6082601",
    "source": "百度热搜"
   },
   {
-   "title": "杨利伟：2030年前中国人会上月球",
-   "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E5%88%A9%E4%BC%9F%EF%BC%9A2030%E5%B9%B4%E5%89%8D%E4%B8%AD%E5%9B%BD%E4%BA%BA%E4%BC%9A%E4%B8%8A%E6%9C%88%E7%90%83",
-   "hot": "5983292",
+   "title": "特朗普谈死刑执行：子弹非常管用",
+   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%B0%88%E6%AD%BB%E5%88%91%E6%89%A7%E8%A1%8C%EF%BC%9A%E5%AD%90%E5%BC%B9%E9%9D%9E%E5%B8%B8%E7%AE%A1%E7%94%A8",
+   "hot": "5984610",
    "source": "百度热搜"
   },
   {
-   "title": "38岁男子因年龄大被买1送1到电诈园区",
-   "url": "https://www.baidu.com/s?wd=38%E5%B2%81%E7%94%B7%E5%AD%90%E5%9B%A0%E5%B9%B4%E9%BE%84%E5%A4%A7%E8%A2%AB%E4%B9%B01%E9%80%811%E5%88%B0%E7%94%B5%E8%AF%88%E5%9B%AD%E5%8C%BA",
-   "hot": "5898824",
+   "title": "卫健委提醒肝吸虫是一类致癌生物",
+   "url": "https://www.baidu.com/s?wd=%E5%8D%AB%E5%81%A5%E5%A7%94%E6%8F%90%E9%86%92%E8%82%9D%E5%90%B8%E8%99%AB%E6%98%AF%E4%B8%80%E7%B1%BB%E8%87%B4%E7%99%8C%E7%94%9F%E7%89%A9",
+   "hot": "5887175",
    "source": "百度热搜"
   },
   {
-   "title": "手机还是便宜不了！等等党可能又输了",
-   "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E8%BF%98%E6%98%AF%E4%BE%BF%E5%AE%9C%E4%B8%8D%E4%BA%86%EF%BC%81%E7%AD%89%E7%AD%89%E5%85%9A%E5%8F%AF%E8%83%BD%E5%8F%88%E8%BE%93%E4%BA%86",
-   "hot": "5791883",
+   "title": "倪虹洁被自家小猫抓成“刀疤脸”",
+   "url": "https://www.baidu.com/s?wd=%E5%80%AA%E8%99%B9%E6%B4%81%E8%A2%AB%E8%87%AA%E5%AE%B6%E5%B0%8F%E7%8C%AB%E6%8A%93%E6%88%90%E2%80%9C%E5%88%80%E7%96%A4%E8%84%B8%E2%80%9D",
+   "hot": "5810163",
    "source": "百度热搜"
   },
   {
-   "title": "卢伟冰：每个手机厂商都在巨额亏损",
-   "url": "https://www.baidu.com/s?wd=%E5%8D%A2%E4%BC%9F%E5%86%B0%EF%BC%9A%E6%AF%8F%E4%B8%AA%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E9%83%BD%E5%9C%A8%E5%B7%A8%E9%A2%9D%E4%BA%8F%E6%8D%9F",
-   "hot": "5699256",
+   "title": "大伯想给85岁父亲找老伴遭红娘婉拒",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E4%BC%AF%E6%83%B3%E7%BB%9985%E5%B2%81%E7%88%B6%E4%BA%B2%E6%89%BE%E8%80%81%E4%BC%B4%E9%81%AD%E7%BA%A2%E5%A8%98%E5%A9%89%E6%8B%92",
+   "hot": "5706739",
    "source": "百度热搜"
   },
   {
-   "title": "中央明确明年继续提高养老金",
-   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91",
-   "hot": "5613812",
+   "title": "手机壳中的“爱马仕”单价直冲千元",
+   "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%A3%B3%E4%B8%AD%E7%9A%84%E2%80%9C%E7%88%B1%E9%A9%AC%E4%BB%95%E2%80%9D%E5%8D%95%E4%BB%B7%E7%9B%B4%E5%86%B2%E5%8D%83%E5%85%83",
+   "hot": "5615499",
    "source": "百度热搜"
   },
   {
-   "title": "订单排到2030年！中国造船全球爆单",
-   "url": "https://www.baidu.com/s?wd=%E8%AE%A2%E5%8D%95%E6%8E%92%E5%88%B02030%E5%B9%B4%EF%BC%81%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95",
-   "hot": "5504161",
+   "title": "中国居民医保个人缴费三年不涨",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%B1%85%E6%B0%91%E5%8C%BB%E4%BF%9D%E4%B8%AA%E4%BA%BA%E7%BC%B4%E8%B4%B9%E4%B8%89%E5%B9%B4%E4%B8%8D%E6%B6%A8",
+   "hot": "5505816",
    "source": "百度热搜"
   },
   {
-   "title": "女子为找前男友泄愤高速逆行50公里",
-   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%BA%E6%89%BE%E5%89%8D%E7%94%B7%E5%8F%8B%E6%B3%84%E6%84%A4%E9%AB%98%E9%80%9F%E9%80%86%E8%A1%8C50%E5%85%AC%E9%87%8C",
-   "hot": "5416511",
+   "title": "塔图姆当选NBA杯MVP",
+   "url": "https://www.baidu.com/s?wd=%E5%A1%94%E5%9B%BE%E5%A7%86%E5%BD%93%E9%80%89NBA%E6%9D%AFMVP",
+   "hot": "5413578",
    "source": "百度热搜"
   },
   {
-   "title": "内塔尼亚胡严重超时大喊“我不走”",
-   "url": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%A5%E9%87%8D%E8%B6%85%E6%97%B6%E5%A4%A7%E5%96%8A%E2%80%9C%E6%88%91%E4%B8%8D%E8%B5%B0%E2%80%9D",
-   "hot": "5333948",
+   "title": "女司机高速逆行狂飙50公里 获刑3年",
+   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E9%80%86%E8%A1%8C%E7%8B%82%E9%A3%9950%E5%85%AC%E9%87%8C%20%E8%8E%B7%E5%88%913%E5%B9%B4",
+   "hot": "5327810",
    "source": "百度热搜"
   },
   {
-   "title": "2块钱一包卡 孩子抽掉一万多",
-   "url": "https://www.baidu.com/s?wd=2%E5%9D%97%E9%92%B1%E4%B8%80%E5%8C%85%E5%8D%A1%20%E5%AD%A9%E5%AD%90%E6%8A%BD%E6%8E%89%E4%B8%80%E4%B8%87%E5%A4%9A",
-   "hot": "5220304",
+   "title": "多少好毛衣都毁在了“洗”上",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%B0%91%E5%A5%BD%E6%AF%9B%E8%A1%A3%E9%83%BD%E6%AF%81%E5%9C%A8%E4%BA%86%E2%80%9C%E6%B4%97%E2%80%9D%E4%B8%8A",
+   "hot": "5234806",
    "source": "百度热搜"
   },
   {
-   "title": "男子救出翻车老人反被质问为何撞人",
-   "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%95%91%E5%87%BA%E7%BF%BB%E8%BD%A6%E8%80%81%E4%BA%BA%E5%8F%8D%E8%A2%AB%E8%B4%A8%E9%97%AE%E4%B8%BA%E4%BD%95%E6%92%9E%E4%BA%BA",
-   "hot": "5137413",
+   "title": "重庆市委：坚决拥护党中央决定",
+   "url": "https://www.baidu.com/s?wd=%E9%87%8D%E5%BA%86%E5%B8%82%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A",
+   "hot": "5121727",
    "source": "百度热搜"
+  },
+  {
+   "title": "经常熬夜周末猛补觉能挽回伤害吗",
+   "url": "https://www.baidu.com/s?wd=%E7%BB%8F%E5%B8%B8%E7%86%AC%E5%A4%9C%E5%91%A8%E6%9C%AB%E7%8C%9B%E8%A1%A5%E8%A7%89%E8%83%BD%E6%8C%BD%E5%9B%9E%E4%BC%A4%E5%AE%B3%E5%90%97",
+   "hot": "5045315",
+   "source": "百度热搜"
+  },
+  {
+   "title": "国家医保局：坚决杜绝大病保险赤字",
+   "url": "https://so.toutiao.com/search?keyword=%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E5%B1%80%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%9D%9C%E7%BB%9D%E5%A4%A7%E7%97%85%E4%BF%9D%E9%99%A9%E8%B5%A4%E5%AD%97",
+   "hot": "23266565",
+   "source": "今日头条"
+  },
+  {
+   "title": "特朗普谈死刑执行：子弹极其管用",
+   "url": "https://so.toutiao.com/search?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E8%B0%88%E6%AD%BB%E5%88%91%E6%89%A7%E8%A1%8C%EF%BC%9A%E5%AD%90%E5%BC%B9%E6%9E%81%E5%85%B6%E7%AE%A1%E7%94%A8",
+   "hot": "21052458",
+   "source": "今日头条"
+  },
+  {
+   "title": "明年经济怎么干？把握重点是关键",
+   "url": "https://so.toutiao.com/search?keyword=%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E6%80%8E%E4%B9%88%E5%B9%B2%EF%BC%9F%E6%8A%8A%E6%8F%A1%E9%87%8D%E7%82%B9%E6%98%AF%E5%85%B3%E9%94%AE",
+   "hot": "19049052",
+   "source": "今日头条"
+  },
+  {
+   "title": "抹黑梁杰财的美国歌手挑衅中国网友",
+   "url": "https://so.toutiao.com/search?keyword=%E6%8A%B9%E9%BB%91%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E7%BE%8E%E5%9B%BD%E6%AD%8C%E6%89%8B%E6%8C%91%E8%A1%85%E4%B8%AD%E5%9B%BD%E7%BD%91%E5%8F%8B",
+   "hot": "17236295",
+   "source": "今日头条"
+  },
+  {
+   "title": "农村白事办席提前5天报备引质疑",
+   "url": "https://so.toutiao.com/search?keyword=%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87%E5%BC%95%E8%B4%A8%E7%96%91",
+   "hot": "15596045",
+   "source": "今日头条"
   },
   {
    "title": "幼儿园要招2岁娃了",
-   "url": "https://www.baidu.com/s?wd=%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%A6%81%E6%8B%9B2%E5%B2%81%E5%A8%83%E4%BA%86",
-   "hot": "5042443",
-   "source": "百度热搜"
-  },
-  {
-   "title": "以色列新总理称战争目标尚未实现",
-   "url": "https://so.toutiao.com/search?keyword=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E7%A7%B0%E6%88%98%E4%BA%89%E7%9B%AE%E6%A0%87%E5%B0%9A%E6%9C%AA%E5%AE%9E%E7%8E%B0",
-   "hot": "28931727",
+   "url": "https://so.toutiao.com/search?keyword=%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%A6%81%E6%8B%9B2%E5%B2%81%E5%A8%83%E4%BA%86",
+   "hot": "14111885",
    "source": "今日头条"
   },
   {
-   "title": "沙特王储将缺席G20峰会",
-   "url": "https://so.toutiao.com/search?keyword=%E6%B2%99%E7%89%B9%E7%8E%8B%E5%82%A8%E5%B0%86%E7%BC%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
-   "hot": "26178509",
+   "title": "2026年度个人养老金缴存月底截止",
+   "url": "https://so.toutiao.com/search?keyword=2026%E5%B9%B4%E5%BA%A6%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%91%E7%BC%B4%E5%AD%98%E6%9C%88%E5%BA%95%E6%88%AA%E6%AD%A2",
+   "hot": "12768961",
    "source": "今日头条"
   },
   {
-   "title": "中央经济工作会议里的民生“含金量”",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8C%E7%9A%84%E6%B0%91%E7%94%9F%E2%80%9C%E5%90%AB%E9%87%91%E9%87%8F%E2%80%9D",
-   "hot": "23687295",
+   "title": "医疗保障法明年1月1日起施行",
+   "url": "https://so.toutiao.com/search?keyword=%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E6%B3%95%E6%98%8E%E5%B9%B41%E6%9C%881%E6%97%A5%E8%B5%B7%E6%96%BD%E8%A1%8C",
+   "hot": "11553834",
    "source": "今日头条"
   },
   {
-   "title": "A股上演奇迹日",
-   "url": "https://so.toutiao.com/search?keyword=A%E8%82%A1%E4%B8%8A%E6%BC%94%E5%A5%87%E8%BF%B9%E6%97%A5",
-   "hot": "21433151",
+   "title": "一席杀猪饭一寨团圆情",
+   "url": "https://so.toutiao.com/search?keyword=%E4%B8%80%E5%B8%AD%E6%9D%80%E7%8C%AA%E9%A5%AD%E4%B8%80%E5%AF%A8%E5%9B%A2%E5%9C%86%E6%83%85",
+   "hot": "10454341",
    "source": "今日头条"
   },
   {
-   "title": "内塔尼亚胡发言超时仍拒绝下台",
-   "url": "https://so.toutiao.com/search?keyword=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A8%80%E8%B6%85%E6%97%B6%E4%BB%8D%E6%8B%92%E7%BB%9D%E4%B8%8B%E5%8F%B0",
-   "hot": "19393517",
+   "title": "河南部分高速路段禁止所有车辆上站",
+   "url": "https://so.toutiao.com/search?keyword=%E6%B2%B3%E5%8D%97%E9%83%A8%E5%88%86%E9%AB%98%E9%80%9F%E8%B7%AF%E6%AE%B5%E7%A6%81%E6%AD%A2%E6%89%80%E6%9C%89%E8%BD%A6%E8%BE%86%E4%B8%8A%E7%AB%99",
+   "hot": "9459479",
    "source": "今日头条"
   },
   {
-   "title": "特朗普为何5天3次为梁杰财案发声",
-   "url": "https://so.toutiao.com/search?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%955%E5%A4%A93%E6%AC%A1%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%8F%91%E5%A3%B0",
-   "hot": "17547979",
+   "title": "重庆放3天雪假？假的",
+   "url": "https://so.toutiao.com/search?keyword=%E9%87%8D%E5%BA%86%E6%94%BE3%E5%A4%A9%E9%9B%AA%E5%81%87%EF%BC%9F%E5%81%87%E7%9A%84",
+   "hot": "8559291",
    "source": "今日头条"
   },
   {
-   "title": "A股“股王”贵州茅台创年内新高",
-   "url": "https://so.toutiao.com/search?keyword=A%E8%82%A1%E2%80%9C%E8%82%A1%E7%8E%8B%E2%80%9D%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%88%9B%E5%B9%B4%E5%86%85%E6%96%B0%E9%AB%98",
-   "hot": "15878068",
+   "title": "辅助生殖进医保一年多生30万个娃",
+   "url": "https://so.toutiao.com/search?keyword=%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E8%BF%9B%E5%8C%BB%E4%BF%9D%E4%B8%80%E5%B9%B4%E5%A4%9A%E7%94%9F30%E4%B8%87%E4%B8%AA%E5%A8%83",
+   "hot": "7744766",
    "source": "今日头条"
   },
   {
-   "title": "女子收420万彩礼结婚不到一年离婚",
-   "url": "https://so.toutiao.com/search?keyword=%E5%A5%B3%E5%AD%90%E6%94%B6420%E4%B8%87%E5%BD%A9%E7%A4%BC%E7%BB%93%E5%A9%9A%E4%B8%8D%E5%88%B0%E4%B8%80%E5%B9%B4%E7%A6%BB%E5%A9%9A",
-   "hot": "14367070",
+   "title": "6名原中管干部被通报 中纪委发声",
+   "url": "https://so.toutiao.com/search?keyword=6%E5%90%8D%E5%8E%9F%E4%B8%AD%E7%AE%A1%E5%B9%B2%E9%83%A8%E8%A2%AB%E9%80%9A%E6%8A%A5%20%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0",
+   "hot": "7007754",
    "source": "今日头条"
   },
   {
-   "title": "梁杰财之死美国民主党大佬为何沉默",
-   "url": "https://so.toutiao.com/search?keyword=%E6%A2%81%E6%9D%B0%E8%B4%A2%E4%B9%8B%E6%AD%BB%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%85%9A%E5%A4%A7%E4%BD%AC%E4%B8%BA%E4%BD%95%E6%B2%89%E9%BB%98",
-   "hot": "12999863",
+   "title": "睡眠是健康的头等大事",
+   "url": "https://so.toutiao.com/search?keyword=%E7%9D%A1%E7%9C%A0%E6%98%AF%E5%81%A5%E5%BA%B7%E7%9A%84%E5%A4%B4%E7%AD%89%E5%A4%A7%E4%BA%8B",
+   "hot": "6340878",
    "source": "今日头条"
   },
   {
-   "title": "空军军乐团指挥回应皮肤黑",
-   "url": "https://so.toutiao.com/search?keyword=%E7%A9%BA%E5%86%9B%E5%86%9B%E4%B9%90%E5%9B%A2%E6%8C%87%E6%8C%A5%E5%9B%9E%E5%BA%94%E7%9A%AE%E8%82%A4%E9%BB%91",
-   "hot": "11762762",
+   "title": "1.5亿个养老金账户为什么大多躺平了",
+   "url": "https://so.toutiao.com/search?keyword=1.5%E4%BA%BF%E4%B8%AA%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E8%BA%BA%E5%B9%B3%E4%BA%86",
+   "hot": "5737464",
    "source": "今日头条"
   },
   {
-   "title": "“乌鲁木齐停车费无上限”不实",
-   "url": "https://so.toutiao.com/search?keyword=%E2%80%9C%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%81%9C%E8%BD%A6%E8%B4%B9%E6%97%A0%E4%B8%8A%E9%99%90%E2%80%9D%E4%B8%8D%E5%AE%9E",
-   "hot": "10643387",
+   "title": "湖北原省长王晓东被双开",
+   "url": "https://so.toutiao.com/search?keyword=%E6%B9%96%E5%8C%97%E5%8E%9F%E7%9C%81%E9%95%BF%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80",
+   "hot": "5191472",
    "source": "今日头条"
   },
   {
-   "title": "普京要把核弹顶到北约家门口吗",
-   "url": "https://so.toutiao.com/search?keyword=%E6%99%AE%E4%BA%AC%E8%A6%81%E6%8A%8A%E6%A0%B8%E5%BC%B9%E9%A1%B6%E5%88%B0%E5%8C%97%E7%BA%A6%E5%AE%B6%E9%97%A8%E5%8F%A3%E5%90%97",
-   "hot": "9630535",
+   "title": "羽绒服卖不动了吗",
+   "url": "https://so.toutiao.com/search?keyword=%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86%E5%90%97",
+   "hot": "4697438",
    "source": "今日头条"
   },
   {
-   "title": "专家：中国应制定国民收入倍增计划",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%BA%94%E5%88%B6%E5%AE%9A%E5%9B%BD%E6%B0%91%E6%94%B6%E5%85%A5%E5%80%8D%E5%A2%9E%E8%AE%A1%E5%88%92",
-   "hot": "8714068",
+   "title": "泽连斯基称乌方支持节日停火",
+   "url": "https://so.toutiao.com/search?keyword=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E4%B9%8C%E6%96%B9%E6%94%AF%E6%8C%81%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB",
+   "hot": "4250418",
    "source": "今日头条"
   },
   {
-   "title": "两名女兵雨中下直升机步调瞬间一致",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%A4%E5%90%8D%E5%A5%B3%E5%85%B5%E9%9B%A8%E4%B8%AD%E4%B8%8B%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%AD%A5%E8%B0%83%E7%9E%AC%E9%97%B4%E4%B8%80%E8%87%B4",
-   "hot": "7884815",
+   "title": "南京大屠杀幸存者：再没人敢欺负我们",
+   "url": "https://so.toutiao.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E5%B9%B8%E5%AD%98%E8%80%85%EF%BC%9A%E5%86%8D%E6%B2%A1%E4%BA%BA%E6%95%A2%E6%AC%BA%E8%B4%9F%E6%88%91%E4%BB%AC",
+   "hot": "3845937",
    "source": "今日头条"
   },
   {
-   "title": "甲亢哥的中文已经超越了我的英文",
-   "url": "https://so.toutiao.com/search?keyword=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%9A%84%E4%B8%AD%E6%96%87%E5%B7%B2%E7%BB%8F%E8%B6%85%E8%B6%8A%E4%BA%86%E6%88%91%E7%9A%84%E8%8B%B1%E6%96%87",
-   "hot": "7134476",
+   "title": "河南降水预报图呈灰黑色 专家解读",
+   "url": "https://so.toutiao.com/search?keyword=%E6%B2%B3%E5%8D%97%E9%99%8D%E6%B0%B4%E9%A2%84%E6%8A%A5%E5%9B%BE%E5%91%88%E7%81%B0%E9%BB%91%E8%89%B2%20%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BB",
+   "hot": "3479948",
    "source": "今日头条"
   },
   {
-   "title": "媒体：网红打扰梁杰财老家无底线",
-   "url": "https://so.toutiao.com/search?keyword=%E5%AA%92%E4%BD%93%EF%BC%9A%E7%BD%91%E7%BA%A2%E6%89%93%E6%89%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%80%81%E5%AE%B6%E6%97%A0%E5%BA%95%E7%BA%BF",
-   "hot": "6455541",
+   "title": "特朗普：普京同意在节日期间实施停火",
+   "url": "https://so.toutiao.com/search?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%99%AE%E4%BA%AC%E5%90%8C%E6%84%8F%E5%9C%A8%E8%8A%82%E6%97%A5%E6%9C%9F%E9%97%B4%E5%AE%9E%E6%96%BD%E5%81%9C%E7%81%AB",
+   "hot": "3148787",
    "source": "今日头条"
   },
   {
-   "title": "内塔尼亚胡下台",
-   "url": "https://so.toutiao.com/search?keyword=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0",
-   "hot": "5841215",
+   "title": "养老服务师考试怎么报名、考什么",
+   "url": "https://so.toutiao.com/search?keyword=%E5%85%BB%E8%80%81%E6%9C%8D%E5%8A%A1%E5%B8%88%E8%80%83%E8%AF%95%E6%80%8E%E4%B9%88%E6%8A%A5%E5%90%8D%E3%80%81%E8%80%83%E4%BB%80%E4%B9%88",
+   "hot": "2849140",
    "source": "今日头条"
   },
   {
-   "title": "摩尔线程靠什么实现惊人业绩增长",
-   "url": "https://so.toutiao.com/search?keyword=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E9%9D%A0%E4%BB%80%E4%B9%88%E5%AE%9E%E7%8E%B0%E6%83%8A%E4%BA%BA%E4%B8%9A%E7%BB%A9%E5%A2%9E%E9%95%BF",
-   "hot": "5285349",
+   "title": "河南老君山景区今日限流",
+   "url": "https://so.toutiao.com/search?keyword=%E6%B2%B3%E5%8D%97%E8%80%81%E5%90%9B%E5%B1%B1%E6%99%AF%E5%8C%BA%E4%BB%8A%E6%97%A5%E9%99%90%E6%B5%81",
+   "hot": "2578008",
    "source": "今日头条"
   },
   {
-   "title": "中央定调生育政策",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
-   "hot": "4782382",
+   "title": "马来西亚总理拒绝配合美国卡中国脖子",
+   "url": "https://so.toutiao.com/search?keyword=%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%80%BB%E7%90%86%E6%8B%92%E7%BB%9D%E9%85%8D%E5%90%88%E7%BE%8E%E5%9B%BD%E5%8D%A1%E4%B8%AD%E5%9B%BD%E8%84%96%E5%AD%90",
+   "hot": "2332678",
    "source": "今日头条"
   },
   {
-   "title": "床单一周不换已经脏到位了",
-   "url": "https://so.toutiao.com/search?keyword=%E5%BA%8A%E5%8D%95%E4%B8%80%E5%91%A8%E4%B8%8D%E6%8D%A2%E5%B7%B2%E7%BB%8F%E8%84%8F%E5%88%B0%E4%BD%8D%E4%BA%86",
-   "hot": "4327278",
+   "title": "美国听证会直指中国机器人产业",
+   "url": "https://so.toutiao.com/search?keyword=%E7%BE%8E%E5%9B%BD%E5%90%AC%E8%AF%81%E4%BC%9A%E7%9B%B4%E6%8C%87%E4%B8%AD%E5%9B%BD%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%A7%E4%B8%9A",
+   "hot": "2110695",
    "source": "今日头条"
   },
   {
-   "title": "前男友曝刘晓庆私生活混乱",
-   "url": "https://so.toutiao.com/search?keyword=%E5%89%8D%E7%94%B7%E5%8F%8B%E6%9B%9D%E5%88%98%E6%99%93%E5%BA%86%E7%A7%81%E7%94%9F%E6%B4%BB%E6%B7%B7%E4%B9%B1",
-   "hot": "3915483",
+   "title": "国家发改委将深入实施扩大内需战略",
+   "url": "https://so.toutiao.com/search?keyword=%E5%9B%BD%E5%AE%B6%E5%8F%91%E6%94%B9%E5%A7%94%E5%B0%86%E6%B7%B1%E5%85%A5%E5%AE%9E%E6%96%BD%E6%89%A9%E5%A4%A7%E5%86%85%E9%9C%80%E6%88%98%E7%95%A5",
+   "hot": "1909835",
    "source": "今日头条"
   },
   {
-   "title": "中东部将再迎一轮大范围雨雪",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%AD%E4%B8%9C%E9%83%A8%E5%B0%86%E5%86%8D%E8%BF%8E%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA",
-   "hot": "3542876",
+   "title": "霍启刚携郭晶晶与马龙上演梦幻联动",
+   "url": "https://so.toutiao.com/search?keyword=%E9%9C%8D%E5%90%AF%E5%88%9A%E6%90%BA%E9%83%AD%E6%99%B6%E6%99%B6%E4%B8%8E%E9%A9%AC%E9%BE%99%E4%B8%8A%E6%BC%94%E6%A2%A6%E5%B9%BB%E8%81%94%E5%8A%A8",
+   "hot": "1728091",
    "source": "今日头条"
   },
   {
-   "title": "记者追踪濒死病猪宰销产业链",
-   "url": "https://so.toutiao.com/search?keyword=%E8%AE%B0%E8%80%85%E8%BF%BD%E8%B8%AA%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E5%AE%B0%E9%94%80%E4%BA%A7%E4%B8%9A%E9%93%BE",
-   "hot": "3205726",
+   "title": "媒体人替张嘉郡抱不平",
+   "url": "https://so.toutiao.com/search?keyword=%E5%AA%92%E4%BD%93%E4%BA%BA%E6%9B%BF%E5%BC%A0%E5%98%89%E9%83%A1%E6%8A%B1%E4%B8%8D%E5%B9%B3",
+   "hot": "1563641",
    "source": "今日头条"
   },
   {
-   "title": "水皮谈国家队出手：对操盘手是大考验",
-   "url": "https://so.toutiao.com/search?keyword=%E6%B0%B4%E7%9A%AE%E8%B0%88%E5%9B%BD%E5%AE%B6%E9%98%9F%E5%87%BA%E6%89%8B%EF%BC%9A%E5%AF%B9%E6%93%8D%E7%9B%98%E6%89%8B%E6%98%AF%E5%A4%A7%E8%80%83%E9%AA%8C",
-   "hot": "2900661",
+   "title": "男子用涉诈赃款买茅台洗钱被拦截",
+   "url": "https://so.toutiao.com/search?keyword=%E7%94%B7%E5%AD%90%E7%94%A8%E6%B6%89%E8%AF%88%E8%B5%83%E6%AC%BE%E4%B9%B0%E8%8C%85%E5%8F%B0%E6%B4%97%E9%92%B1%E8%A2%AB%E6%8B%A6%E6%88%AA",
+   "hot": "1414841",
    "source": "今日头条"
   },
   {
-   "title": "中国航展第四日飞行表演精彩集锦",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E7%AC%AC%E5%9B%9B%E6%97%A5%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94%E7%B2%BE%E5%BD%A9%E9%9B%86%E9%94%A6",
-   "hot": "2624627",
-   "source": "今日头条"
-  },
-  {
-   "title": "埃森科特：一个时代的终结者",
-   "url": "https://so.toutiao.com/search?keyword=%E5%9F%83%E6%A3%AE%E7%A7%91%E7%89%B9%EF%BC%9A%E4%B8%80%E4%B8%AA%E6%97%B6%E4%BB%A3%E7%9A%84%E7%BB%88%E7%BB%93%E8%80%85",
-   "hot": "2374860",
-   "source": "今日头条"
-  },
-  {
-   "title": "王楚钦回应发球被罚后状态起伏",
-   "url": "https://so.toutiao.com/search?keyword=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%9B%9E%E5%BA%94%E5%8F%91%E7%90%83%E8%A2%AB%E7%BD%9A%E5%90%8E%E7%8A%B6%E6%80%81%E8%B5%B7%E4%BC%8F",
-   "hot": "2148862",
-   "source": "今日头条"
-  },
-  {
-   "title": "华裔厨师遇害美媒为何集体装瞎",
-   "url": "https://so.toutiao.com/search?keyword=%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E7%BE%8E%E5%AA%92%E4%B8%BA%E4%BD%95%E9%9B%86%E4%BD%93%E8%A3%85%E7%9E%8E",
-   "hot": "1944371",
-   "source": "今日头条"
-  },
-  {
-   "title": "为什么越讲道理孩子越不听",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B6%8A%E8%AE%B2%E9%81%93%E7%90%86%E5%AD%A9%E5%AD%90%E8%B6%8A%E4%B8%8D%E5%90%AC",
-   "hot": "1759340",
-   "source": "今日头条"
-  },
-  {
-   "title": "中方回应普京最新涉华表态",
-   "url": "https://so.toutiao.com/search?keyword=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81",
-   "hot": "1591916",
+   "title": "台军退役上将感佩蒋万安反“台独”",
+   "url": "https://so.toutiao.com/search?keyword=%E5%8F%B0%E5%86%9B%E9%80%80%E5%BD%B9%E4%B8%8A%E5%B0%86%E6%84%9F%E4%BD%A9%E8%92%8B%E4%B8%87%E5%AE%89%E5%8F%8D%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D",
+   "hot": "1280201",
    "source": "今日头条"
   }
  ],
@@ -874,79 +873,79 @@
   {
    "title": "Qwen/Qwen3.8-27B",
    "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-   "meta": "❤ 21367",
+   "meta": "❤ 21405",
    "source": "HuggingFace"
   },
   {
    "title": "black-forest-labs/FLUX.1-dev",
    "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-   "meta": "❤ 16205",
+   "meta": "❤ 16214",
    "source": "HuggingFace"
   },
   {
    "title": "Lightricks/LTX-2.5",
    "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "meta": "❤ 15156",
+   "meta": "❤ 15259",
    "source": "HuggingFace"
   },
   {
    "title": "deepseek-ai/DeepSeek-R1",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-   "meta": "❤ 13720",
+   "meta": "❤ 13721",
    "source": "HuggingFace"
   },
   {
    "title": "moonshotai/Kimi-K3",
    "url": "https://huggingface.co/moonshotai/Kimi-K3",
-   "meta": "❤ 11924",
-   "source": "HuggingFace"
-  },
-  {
-   "title": "stabilityai/stable-diffusion-xl-base-1.0",
-   "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
-   "meta": "❤ 8443",
-   "source": "HuggingFace"
-  },
-  {
-   "title": "facebook/sam3",
-   "url": "https://huggingface.co/facebook/sam3",
-   "meta": "❤ 8408",
-   "source": "HuggingFace"
-  },
-  {
-   "title": "meta-llama/Llama-3.1-8B-Instruct",
-   "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-   "meta": "❤ 8348",
+   "meta": "❤ 11933",
    "source": "HuggingFace"
   },
   {
    "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "meta": "❤ 8230",
+   "meta": "❤ 8613",
+   "source": "HuggingFace"
+  },
+  {
+   "title": "facebook/sam3",
+   "url": "https://huggingface.co/facebook/sam3",
+   "meta": "❤ 8474",
+   "source": "HuggingFace"
+  },
+  {
+   "title": "stabilityai/stable-diffusion-xl-base-1.0",
+   "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+   "meta": "❤ 8450",
+   "source": "HuggingFace"
+  },
+  {
+   "title": "meta-llama/Llama-3.1-8B-Instruct",
+   "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+   "meta": "❤ 8355",
    "source": "HuggingFace"
   },
   {
    "title": "hexgrad/Kokoro-82M",
    "url": "https://huggingface.co/hexgrad/Kokoro-82M",
-   "meta": "❤ 7488",
+   "meta": "❤ 7492",
    "source": "HuggingFace"
   },
   {
    "title": "Qwen/Qwen3.8-Flash-Next",
    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-   "meta": "❤ 7305",
+   "meta": "❤ 7361",
    "source": "HuggingFace"
   },
   {
    "title": "MiniMaxAI/MiniMax-H3",
    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
-   "meta": "❤ 7136",
+   "meta": "❤ 7182",
    "source": "HuggingFace"
   },
   {
    "title": "meta-llama/Meta-Llama-3-8B-Instruct",
    "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-   "meta": "❤ 7094",
+   "meta": "❤ 7179",
    "source": "HuggingFace"
   },
   {
@@ -958,14 +957,14 @@
   {
    "title": "black-forest-labs/FLUX.1-schnell",
    "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
-   "meta": "❤ 7054",
+   "meta": "❤ 7064",
    "source": "HuggingFace"
   },
   {
    "title": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "desc": "超越 Linux、CUDA 和操作系统：基于裸机 UEFI 的 Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM & SM86 SASS 架构（150 tok/s， 22 GB 显存中容纳 64K 个上下文，采用 Tiny C 语言及热重载技术）。",
-   "meta": "⭐ 7026 · Assembly",
+   "meta": "⭐ 7064 · Assembly",
    "source": "GitHub",
    "desc_en": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload)."
   },
@@ -981,7 +980,7 @@
    "title": "Future-Proof-DS/interactive-ai-ml-tools",
    "url": "https://github.com/Future-Proof-DS/interactive-ai-ml-tools",
    "desc": "面向数据科学家的免费交互式工具，用于学习 MLOps、机器学习系统设计和代理式分析：生产级机器学习系统图、机器学习项目结构、数据漂移模拟器、代理式分析系统图以及 AI 评估工具。",
-   "meta": "⭐ 307 · ",
+   "meta": "⭐ 308 · ",
    "source": "GitHub",
    "desc_en": "Free interactive tools for data scientists to learn MLOps, ML system design and agentic analytics: a production ML system map, ML project structure, data drift simulator, agentic analytics system map and AI evals."
   },
@@ -997,7 +996,7 @@
    "title": "Fazmin/AILearningGuide",
    "url": "https://github.com/Fazmin/AILearningGuide",
    "desc": "一款交互式桌面应用，包含 62 个实验，涵盖机器学习基础、Transformer 模型、RAG、智能体、微调和量化等内容。",
-   "meta": "⭐ 278 · TypeScript",
+   "meta": "⭐ 279 · TypeScript",
    "source": "GitHub",
    "desc_en": "Interactive desktop app with 62 labs covering ML fundamentals, transformers, RAG, agents, fine-tuning and quantization and more."
   },
@@ -1012,16 +1011,8 @@
    "title": "LofiSu/OfferHunter",
    "url": "https://github.com/LofiSu/OfferHunter",
    "desc": "Open-source STAR resume skill for AI jobs. Use with Claude, ChatGPT, Codex, Grok, and other agents. Bilingual examples, real JD references, and HTML/LaTeX templates. 中文 AI 求职简历。",
-   "meta": "⭐ 205 · TeX",
+   "meta": "⭐ 206 · TeX",
    "source": "GitHub"
-  },
-  {
-   "title": "NandhaKishorM/sthiti",
-   "url": "https://github.com/NandhaKishorM/sthiti",
-   "desc": "一个能够持续学习的语言模型，它一次只学习一个事实，无论是否有答案，且不会遗忘已知的一切。这是 Embedding Space 发起的一个关于安全超级智能的开源项目。",
-   "meta": "⭐ 171 · Python",
-   "source": "GitHub",
-   "desc_en": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space."
   },
   {
    "title": "Oiltheexemplify/ai-crypto-signals",
@@ -1032,10 +1023,18 @@
    "desc_en": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot."
   },
   {
+   "title": "NandhaKishorM/sthiti",
+   "url": "https://github.com/NandhaKishorM/sthiti",
+   "desc": "一个能够持续学习的语言模型，它一次只学习一个事实，无论是否有答案，且不会遗忘已知的一切。这是 Embedding Space 发起的一个关于安全超级智能的开源项目。",
+   "meta": "⭐ 171 · Python",
+   "source": "GitHub",
+   "desc_en": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space."
+  },
+  {
    "title": "starlinghq/starling",
    "url": "https://github.com/starlinghq/starling",
    "desc": "在 .NET 中实现本地 AI，无需 Python 辅助进程，也无需 API 密钥：通过 Microsoft.Extensions.AI，在 ONNX Runtime（CPU/CUDA）上实现嵌入、实体提取、图像和视频搜索以及聊天功能。",
-   "meta": "⭐ 165 · C#",
+   "meta": "⭐ 164 · C#",
    "source": "GitHub",
    "desc_en": "Local AI in .NET, with no Python sidecar and no API key: embeddings, entity extraction, image and video search and chat on ONNX Runtime (CPU/CUDA), through Microsoft.Extensions.AI."
   },
@@ -1043,7 +1042,7 @@
    "title": "Future-Proof-DS/mlops-for-data-scientists",
    "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
    "desc": "面向数据科学家的免费 MLOps 课程。这是一门分为 5 个部分的实践型迷你课程，内容涵盖从笔记本到生产环境的整个流程：uv、FastAPI、Docker、MLflow、GitHub Actions 和 Evidently。",
-   "meta": "⭐ 132 · Python",
+   "meta": "⭐ 141 · Python",
    "source": "GitHub",
    "desc_en": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently."
   },
@@ -1051,7 +1050,7 @@
    "title": "doem97/cvsm",
    "url": "https://github.com/doem97/cvsm",
    "desc": "一种用于通过编码代理运行受控机器学习实验的状态机协议。",
-   "meta": "⭐ 124 · Python",
+   "meta": "⭐ 123 · Python",
    "source": "GitHub",
    "desc_en": "A state machine protocol for running controlled ML experiments with coding agents."
   },
@@ -1072,12 +1071,12 @@
    "desc_en": "NLP for Machine Learning Bootcamp."
   },
   {
-   "title": "raingracklegive/AI-Engineering-Workshop",
-   "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
-   "desc": "AI工程研讨会汇集了涵盖大型语言模型（LLMs）、RAG、MCP和AI智能体的实践教程和项目。",
-   "meta": "⭐ 116 · ",
+   "title": "zhushen12580/tangshi-gpt",
+   "url": "https://github.com/zhushen12580/tangshi-gpt",
+   "desc": "在浏览器中从零开始训练一个约100万参数的字符级GPT模型，并观察它如何学会创作唐代五言绝句：实时损失曲线、每50步生成一次样本、注意力热力图。基于TensorFlow.js、WebGPU/WebGL，无需安装。",
+   "meta": "⭐ 117 · TypeScript",
    "source": "GitHub",
-   "desc_en": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents."
+   "desc_en": "Train a ~1M-parameter character-level GPT from scratch in your browser and watch it learn to write Tang-dynasty five-character quatrains: live loss curve, samples every 50 steps, attention heatmaps. TensorFlow.js, WebGPU/WebGL, no install."
   }
  ],
  "stats": {
